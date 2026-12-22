@@ -1,7 +1,7 @@
 {
   "repository": "uwuclxdy/clauth-freebuff-proxy",
   "ref": "refs/heads/mommy",
-  "commit": "cb66eb3f0b6a3b6843ee89470166119e4b1ddd65",
+  "commit": "2fd9a6ce8640fc601cb9ad38eb07e6d0e6f95543",
   "base_ref": "refs/heads/mommy",
   "coverage": {
     "type": "loc",
@@ -132,8 +132,8 @@
             "type": "loc",
             "start_line": 87,
             "end_line": 87,
-            "count": 3,
-            "count_u64": 3
+            "count": 4,
+            "count_u64": 4
           },
           {
             "type": "loc",
@@ -461,8 +461,8 @@
             "type": "loc",
             "start_line": 147,
             "end_line": 147,
-            "count": 5,
-            "count_u64": 5
+            "count": 8,
+            "count_u64": 8
           },
           {
             "type": "loc",
@@ -1168,8 +1168,8 @@
             "type": "loc",
             "start_line": 292,
             "end_line": 292,
-            "count": 9,
-            "count_u64": 9
+            "count": 11,
+            "count_u64": 11
           },
           {
             "type": "loc",
@@ -1707,8 +1707,8 @@
             "type": "loc",
             "start_line": 390,
             "end_line": 390,
-            "count": 4,
-            "count_u64": 4
+            "count": 56,
+            "count_u64": 56
           },
           {
             "type": "loc",
@@ -4805,8 +4805,8 @@
             "type": "loc",
             "start_line": 54,
             "end_line": 54,
-            "count": 20,
-            "count_u64": 20
+            "count": 31,
+            "count_u64": 31
           },
           {
             "type": "loc",
@@ -5397,8 +5397,8 @@
             "type": "loc",
             "start_line": 103,
             "end_line": 103,
-            "count": 180,
-            "count_u64": 180
+            "count": 198,
+            "count_u64": 198
           },
           {
             "type": "loc",
@@ -8083,6 +8083,6 @@
       }
     ]
   },
-  "test_execution_time": 12000000000,
-  "timestamp": "2026-10-28T23:21:35.730969825Z"
+  "test_execution_time": 13000000000,
+  "timestamp": "2026-12-22T17:47:12.054165647Z"
 }
